@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Loup_des_Couleurs"
         mc:Ignorable="d"
-        Title="MainWindow" Width="1280" Height="880"
+        Title="Color Wolf" Width="1280" Height="880"
         WindowState="Normal"
         ResizeMode="NoResize"
         WindowStartupLocation="CenterScreen"
@@ -316,7 +316,7 @@
                     <RotateTransform Angle="-2"/>
                 </Border.RenderTransform>
 
-                <TextBlock Text="🐺 Le Loup des Couleurs 🎨"
+                <TextBlock Text="🐺 Color Wolf 🎨"
                            FontFamily="Comic Sans MS" FontWeight="Black"
                            FontSize="36" Foreground="White"
                            HorizontalAlignment="Center">
@@ -388,7 +388,7 @@
                         <Border.Effect>
                             <DropShadowEffect BlurRadius="20" ShadowDepth="6" Opacity="0.25"/>
                         </Border.Effect>
-                        <TextBlock Text="Montre-moi le…"
+                        <TextBlock Text="Show me..."
                                    FontFamily="Comic Sans MS"
                                    FontWeight="Bold" FontSize="32"
                                    Foreground="#2D2E34"
@@ -410,27 +410,27 @@
                 <Border x:Name="ColorTarget"
                         Width="290" Height="110"
                         CornerRadius="55"
-                        Background="#FF0000"
-                        BorderBrush="White" BorderThickness="8"
+                        Background="#F5F0FF"
+                        BorderBrush="#674D9C" BorderThickness="8"
                         HorizontalAlignment="Center"
                         Margin="0,0,0,24"
                         Cursor="Hand">
                     <Border.Effect>
-                        <DropShadowEffect Color="#991B1B" BlurRadius="0"
-                                          ShadowDepth="16" Direction="270" Opacity="0.9"/>
+                        <DropShadowEffect Color="#3B1F6E" BlurRadius="20"
+                                          ShadowDepth="8" Direction="270" Opacity="0.5"/>
                     </Border.Effect>
                     <Border.RenderTransform>
                         <ScaleTransform x:Name="ColorTargetScale" ScaleX="1" ScaleY="1" CenterX="145" CenterY="55"/>
                     </Border.RenderTransform>
                     <TextBlock x:Name="ColorTargetText"
-                               Text="ROUGE"
+                               Text="RED"
                                FontFamily="Comic Sans MS"
                                FontWeight="Black" FontSize="42"
-                               Foreground="White"
+                               Foreground="Black"
                                HorizontalAlignment="Center"
                                VerticalAlignment="Center">
                         <TextBlock.Effect>
-                            <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.6"/>
+                            <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
                         </TextBlock.Effect>
                     </TextBlock>
                 </Border>
@@ -451,11 +451,11 @@
 
                     <!-- Loup -->
                     <Image x:Name="WolfImage"
-                           Source="Assets/wolf.png"
-                           MaxHeight="290"
-                           HorizontalAlignment="Center"
-                           VerticalAlignment="Bottom"
-                           Stretch="Uniform">
+       Source="/Assets/wolf.png"
+       MaxHeight="290"
+       HorizontalAlignment="Center"
+       VerticalAlignment="Bottom"
+       Stretch="Uniform">
                         <Image.Effect>
                             <DropShadowEffect BlurRadius="30" ShadowDepth="20" Opacity="0.5"/>
                         </Image.Effect>
@@ -474,7 +474,7 @@
                         </Border.Effect>
                         <StackPanel Orientation="Horizontal">
                             <TextBlock Text="★ " Foreground="#674D9C" FontSize="22" VerticalAlignment="Center"/>
-                            <TextBlock Text="Pose la bonne carte !"
+                            <TextBlock Text="Put the right card !"
                                        FontFamily="Comic Sans MS"
                                        FontWeight="Bold" FontSize="22"
                                        Foreground="#674D9C"
@@ -544,7 +544,7 @@
 
                         <!-- Texte central -->
                         <StackPanel HorizontalAlignment="Center">
-                            <TextBlock Text="📲 Pose ta carte ici"
+                            <TextBlock Text="Place your card on the scanner !"
                                        FontFamily="Comic Sans MS"
                                        FontWeight="Black" FontSize="24"
                                        Foreground="White"
